@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CyberSmart – Think Before You Click! An interactive cyber-safety awareness platform for students, parents, and everyday internet users." />
+  <title>CyberSmart – Think Before You Click!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="CyberSmart Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 3L5 7.5V15.5C5 22.3 9.7 28.4 16 30C22.3 28.4 27 22.3 27 15.5V7.5L16 3Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M12 16L14.8 18.8L20.5 13" stroke="#facc15" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>CyberSmart</strong>
+          <small>Think Before You Click!</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#password-safety" class="nav-link">Passwords</a></li>
+          <li><a href="#spot-scam" class="nav-link">Spot Scams</a></li>
+          <li><a href="#simulator" class="nav-link">Simulator</a></li>
+          <li><a href="#quiz" class="nav-link">Quiz</a></li>
+          <li><a href="#scammed" class="nav-link">Get Help</a></li>
+          <li><a href="#slogans" class="nav-link">Slogans</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="hamburger-btn" id="hamburger-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Daily Cyber-Safety Tip Bar -->
+    <div class="daily-tip-bar" role="region" aria-label="Daily Cyber-Safety Tip">
+      <div class="container daily-tip-inner">
+        <span class="tip-badge">Daily Tip</span>
+        <p id="daily-tip-text" class="tip-text">Loading today's cyber-safety tip...</p>
+        <button type="button" class="tip-next-btn" id="next-tip-btn">Next Tip</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Digital Safety Awareness Platform
+          </div>
+          <h1 class="hero-title">
+            CyberSmart
+            <span class="hero-tagline">Think Before You Click!</span>
+          </h1>
+          <p class="hero-description">
+            Every day, millions of students, parents, and everyday internet users face phishing links, fake giveaways, and account takeovers. Learn how to spot online traps, lock down your accounts, and browse with confidence—no technical background required.
+          </p>
+          <div class="hero-cta">
+            <a href="#password-safety" class="btn btn-primary">Explore Safety Tips</a>
+            <a href="#quiz" class="btn btn-secondary">Test Your Knowledge</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Cyber awareness quick facts">
+            <div class="stat-card">
+              <span class="stat-number" data-target="90" data-suffix="%+">0</span>
+              <span class="stat-label">Data breaches start with phishing</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="99" data-suffix="%">0</span>
+              <span class="stat-label">Automated attacks blocked by 2FA</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="1930" data-suffix="">0</span>
+              <span class="stat-label">India Cyber Fraud Helpline</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="cyber-shield-card glass-card">
+            <svg class="hero-svg" viewBox="0 0 400 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="shieldGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+                  <stop offset="100%" stop-color="#070d1f" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="shieldStroke" x1="120" y1="50" x2="280" y2="300" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#38bdf8"/>
+                  <stop offset="50%" stop-color="#00b4d8"/>
+                  <stop offset="100%" stop-color="#facc15"/>
+                </linearGradient>
+              </defs>
+              <circle cx="200" cy="180" r="150" fill="url(#shieldGlow)"/>
+              <circle cx="200" cy="180" r="130" stroke="#38bdf8" stroke-opacity="0.2" stroke-dasharray="6 6"/>
+              <circle cx="200" cy="180" r="95" stroke="#facc15" stroke-opacity="0.25" stroke-dasharray="4 8"/>
+              <path d="M200 58L110 95V175C110 236 148 288 200 306C252 288 290 236 290 175V95L200 58Z" fill="#0f172a" fill-opacity="0.85" stroke="url(#shieldStroke)" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M200 84L134 111V174C134 221 163 262 200 277C237 262 266 221 266 174V111L200 84Z" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+              <rect x="172" y="162" width="56" height="44" rx="8" fill="#1e293b" stroke="#facc15" stroke-width="2.5"/>
+              <path d="M184 162V148C184 139.163 191.163 132 200 132C208.837 132 216 139.163 216 148V162" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="200" cy="182" r="5" fill="#facc15"/>
+              <path d="M200 187V195" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- Floating nodes -->
+              <circle cx="76" cy="112" r="7" fill="#38bdf8"/>
+              <circle cx="324" cy="126" r="7" fill="#facc15"/>
+              <circle cx="88" cy="252" r="6" fill="#facc15"/>
+              <circle cx="312" cy="246" r="6" fill="#38bdf8"/>
+              <path d="M83 115L110 128M317 128L290 138M94 248L124 230M306 242L276 228" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.5"/>
+            </svg>
+            <div class="shield-caption">
+              <span class="badge-safe">Protected</span>
+              <span>2FA + Strong Passphrase + Scam Vigilance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Searchable Safety Tips Bar -->
+    <section class="search-section" aria-label="Search Safety Tips">
+      <div class="container">
+        <div class="search-box glass-card">
+          <div class="search-header">
+            <div>
+              <h2>Quick Safety Search</h2>
+              <p>Filter password tips and common scam warnings by keyword (e.g., <em>OTP, 2FA, prize, link, bank</em>).</p>
+            </div>
+            <span id="search-count" class="search-count" aria-live="polite">Showing all 11 safety guides</span>
+          </div>
+          <div class="search-input-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="M21 21l-4.35-4.35"></path>
+            </svg>
+            <input type="search" id="tips-search" placeholder="Search cyber-safety topics..." aria-label="Search cyber-safety topics" />
+            <button type="button" id="clear-search-btn" class="clear-search-btn" hidden>Clear</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Password Safety Section -->
+    <section id="password-safety" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Module 01</span>
+          <h2 class="section-title">Password Safety</h2>
+          <p class="section-subtitle">
+            Your password is the front door to your digital life. Learn how to make it unbreakable without memorizing gibberish.
+          </p>
+        </div>
+
+        <div class="cards-grid password-grid">
+          <article class="info-card glass-card filterable-card" data-keywords="strong password passphrase length symbols uppercase">
+            <div class="card-icon blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Create Strong Passphrases</h3>
+            <p>Use 12–16+ characters by combining 3–4 unrelated words with numbers and symbols. Long passphrases are easy to remember and hard for computers to crack.</p>
+          </article>
+
+          <article class="info-card glass-card filterable-card" data-keywords="never share password friends family otp privacy">
+            <div class="card-icon yellow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Never Share Passwords</h3>
+            <p>Not with friends, classmates, or anyone claiming to be "tech support." Legitimate companies and teachers will never ask for your password or OTP.</p>
+          </article>
+
+          <article class="info-card glass-card filterable-card" data-keywords="reuse password credential stuffing unique accounts">
+            <div class="card-icon blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+            </div>
+            <h3>Never Reuse Passwords</h3>
+            <p>If one small website suffers a data leak, attackers test that same email and password on your bank, email, and social media ("credential stuffing").</p>
+          </article>
+
+          <article class="info-card glass-card filterable-card" data-keywords="two factor authentication 2fa mfa authenticator app otp">
+            <div class="card-icon yellow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Enable Two-Factor Auth (2FA)</h3>
+            <p>2FA adds a second lock—like an authenticator app code or security key—so even if someone steals your password, they still cannot enter your account.</p>
+          </article>
+
+          <article class="info-card glass-card filterable-card" data-keywords="suspicious login request alert unknown device location">
+            <div class="card-icon blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <h3>Spot Suspicious Login Requests</h3>
+            <p>Got an unexpected "Approve login" prompt or OTP you didn't request? Deny it immediately! Someone is trying to break into your account right now.</p>
+          </article>
+        </div>
+
+        <!-- Fictional Password Examples Comparison -->
+        <div class="password-compare glass-card">
+          <div class="compare-header">
+            <h3>Weak vs. Strong Password Examples (Fictional Samples)</h3>
+            <p>Never enter your real passwords on any website—compare these safe fictional examples instead:</p>
+          </div>
+          <div class="compare-columns">
+            <div class="compare-col weak-col">
+              <div class="col-title">
+                <span class="pill pill-danger">Weak — Easily Cracked</span>
+              </div>
+              <ul class="example-list">
+                <li><code>password123</code> <span>Common dictionary word + predictable numbers</span></li>
+                <li><code>rahul2009</code> <span>First name + birth year (easy to guess from social profiles)</span></li>
+                <li><code>qwerty789</code> <span>Keyboard pattern cracked in under a second</span></li>
+                <li><code>12345678</code> <span>Purely sequential digits with zero complexity</span></li>
+              </ul>
+            </div>
+            <div class="compare-col strong-col">
+              <div class="col-title">
+                <span class="pill pill-success">Strong — Resilient</span>
+              </div>
+              <ul class="example-list">
+                <li><code>BlueMango!Train#49</code> <span>18 chars: 3 unrelated words + symbols + digits</span></li>
+                <li><code>Orbit$Cactus92&amp;Leaf</code> <span>Memorable passphrase with mixed case &amp; punctuation</span></li>
+                <li><code>Skyline-Pebble-84*Mint</code> <span>Long, unique, and impossible to guess</span></li>
+                <li><code>Cloud9!Velvet#River</code> <span>Distinct per account + paired with 2FA</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spot the Scam Section -->
+    <section id="spot-scam" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Module 02</span>
+          <h2 class="section-title">Spot the Scam</h2>
+          <p class="section-subtitle">
+            Scammers rely on urgency, fear, and excitement. Learn the 6 most common online traps and their red flags.
+          </p>
+        </div>
+
+        <div class="cards-grid scam-grid">
+          <article class="scam-card glass-card filterable-card" data-keywords="phishing message email sms bank suspended urgent link">
+            <div class="scam-card-top">
+              <span class="scam-type">01 · Phishing Messages</span>
+              <h3>Fake Account Alerts</h3>
+            </div>
+            <div class="fictional-example">
+              <strong>Example:</strong> "URGENT: Your bank account is suspended! Verify within 2 hours at <code>secure-bank-verify-login.xyz</code> or lose access."
+            </div>
+            <ul class="red-flags">
+              <li>Artificial urgency ("within 2 hours")</li>
+              <li>Unfamiliar or misspelled web domain</li>
+              <li>Generic greeting instead of your name</li>
+            </ul>
+          </article>
+
+          <article class="scam-card glass-card filterable-card" data-keywords="giveaway prize scam free phone gift card lottery">
+            <div class="scam-card-top">
+              <span class="scam-type">02 · Fake Giveaways</span>
+              <h3>Too-Good-To-Be-True Prizes</h3>
+            </div>
+            <div class="fictional-example">
+              <strong>Example:</strong> "CONGRATS! You won a brand-new smartphone! Pay a ₹99 delivery fee and enter your card PIN to claim."
+            </div>
+            <ul class="red-flags">
+              <li>You never entered any contest</li>
+              <li>Asks for a "small fee" or card/UPI PIN</li>
+              <li>Countdown timer pressuring you to rush</li>
+            </ul>
+          </article>
+
+          <article class="scam-card glass-card filterable-card" data-keywords="suspicious links shortened url typosquatting domain">
+            <div class="scam-card-top">
+              <span class="scam-type">03 · Suspicious Links</span>
+              <h3>Lookalike Web Addresses</h3>
+            </div>
+            <div class="fictional-example">
+              <strong>Example:</strong> <code>https://paypa1-support-help.com/login</code> (uses the number <code>1</code> instead of the letter <code>l</code>).
+            </div>
+            <ul class="red-flags">
+              <li>Subtle letter swaps (<code>rn</code> for <code>m</code>, <code>1</code> for <code>l</code>)</li>
+              <li>Extra hyphens and random words added</li>
+              <li>Shortened links hiding the real destination</li>
+            </ul>
+          </article>
+
+          <article class="scam-card glass-card filterable-card" data-keywords="impersonation scam friend relative emergency money">
+            <div class="scam-card-top">
+              <span class="scam-type">04 · Impersonation</span>
+              <h3>"Hi, I Lost My Phone"</h3>
+            </div>
+            <div class="fictional-example">
+              <strong>Example:</strong> "Hey, it's me from a new number! My wallet is stolen—can you transfer ₹5,000 right now? I'll pay you back tonight."
+            </div>
+            <ul class="red-flags">
+              <li>Unknown number claiming to be a friend/family</li>
+              <li>Refuses a quick voice or video call</li>
+              <li>Asks for immediate money or gift cards</li>
+            </ul>
+          </article>
+
+          <article class="scam-card glass-card filterable-card" data-keywords="fake customer support helpline remote access anydesk otp">
+            <div class="scam-card-top">
+              <span class="scam-type">05 · Fake Customer Support</span>
+              <h3>Bogus Helpline Agents</h3>
+            </div>
+            <div class="fictional-example">
+              <strong>Example:</strong> "Hello, I'm calling from Support. Install this screen-sharing app and read me the OTP so I can issue your refund."
+            </div>
+            <ul class="red-flags">
+              <li>Asks you to install remote-control apps</li>
+              <li>Requests your OTP, CVV, or UPI PIN</li>
+              <li>Found via unverified search ads or comments</li>
+            </ul>
+          </article>
+
+          <article class="scam-card glass-card filterable-card" data-keywords="malicious downloads apk exe crack free game virus malware">
+            <div class="scam-card-top">
+              <span class="scam-type">06 · Malicious Downloads</span>
+              <h3>Trojan Apps &amp; "Free" Cracks</h3>
+            </div>
+            <div class="fictional-example">
+              <strong>Example:</strong> "Download <code>ProGame_Unlocked_Free.apk</code> from this random file-sharing link to get unlimited coins!"
+            </div>
+            <ul class="red-flags">
+              <li>Files hosted outside official app stores</li>
+              <li>Promises paid software or game currency for free</li>
+              <li>Requests excessive device permissions</li>
+            </ul>
+          </article>
+        </div>
+
+        <p id="no-search-results" class="no-results" hidden>
+          No safety guides matched your search. Try another keyword like <em>2FA</em>, <em>OTP</em>, or <em>link</em>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Scam Simulator -->
+    <section id="simulator" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Interactive Lab</span>
+          <h2 class="section-title">Interactive Scam Simulator</h2>
+          <p class="section-subtitle">
+            Inspect each fictional message carefully. Decide whether it is <strong>SAFE</strong> or a <strong>SCAM</strong>—and spot the clues!
+          </p>
+        </div>
+
+        <div class="simulator-shell glass-card" id="simulator-app">
+          <div class="sim-top-bar">
+            <div class="sim-meta">
+              <span id="sim-progress" class="sim-pill">Scenario 1 of 8</span>
+              <span id="sim-difficulty" class="difficulty-badge easy">Easy</span>
+            </div>
+            <div class="sim-score-box">
+              Score: <strong id="sim-score">0</strong> / <span id="sim-total">8</span>
+            </div>
+          </div>
+
+          <div class="sim-message-card" id="sim-message-card">
+            <div class="sim-channel" id="sim-channel">SMS Message</div>
+            <div class="sim-sender" id="sim-sender">From: +91-98XXX-XXXXX</div>
+            <div class="sim-body" id="sim-body">
+              <!-- Populated by script.js -->
+            </div>
+          </div>
+
+          <div class="sim-actions" id="sim-actions">
+            <button type="button" class="btn btn-safe" id="btn-mark-safe">
+              <span aria-hidden="true">✓</span> Looks SAFE
+            </button>
+            <button type="button" class="btn btn-scam" id="btn-mark-scam">
+              <span aria-hidden="true">⚠</span> It's a SCAM
+            </button>
+          </div>
+
+          <div class="sim-feedback" id="sim-feedback" hidden aria-live="polite">
+            <div class="feedback-header" id="sim-feedback-title"></div>
+            <p id="sim-feedback-text"></p>
+            <div id="sim-clues" class="sim-clues"></div>
+            <button type="button" class="btn btn-primary" id="sim-next-btn">Next Scenario</button>
+          </div>
+
+          <div class="sim-complete" id="sim-complete" hidden>
+            <h3>Simulation Complete!</h3>
+            <p class="final-score-line">You spotted <strong id="sim-final-score">0</strong> out of <span id="sim-final-total">8</span> scenarios accurately.</p>
+            <p id="sim-final-message" class="final-message"></p>
+            <button type="button" class="btn btn-primary" id="sim-restart-btn">Restart Simulator</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cyber Safety Quiz -->
+    <section id="quiz" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Challenge</span>
+          <h2 class="section-title">Cyber Safety Quiz</h2>
+          <p class="section-subtitle">
+            Test your digital street smarts with 12 real-world questions. Instant feedback after every answer!
+          </p>
+        </div>
+
+        <div class="quiz-shell glass-card" id="quiz-app">
+          <div class="quiz-top">
+            <div class="quiz-progress-text">
+              <span id="quiz-counter">Question 1 of 12</span>
+              <span id="quiz-score-live">Score: 0</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="8" id="quiz-progress-track">
+              <div class="progress-fill" id="quiz-progress-fill" style="width: 8.33%"></div>
+            </div>
+          </div>
+
+          <div id="quiz-stage">
+            <h3 class="quiz-question" id="quiz-question">Loading question...</h3>
+            <div class="quiz-options" id="quiz-options" role="radiogroup" aria-label="Answer choices">
+              <!-- Options populated by script.js -->
+            </div>
+
+            <div class="quiz-feedback" id="quiz-feedback" hidden aria-live="polite">
+              <strong id="quiz-feedback-status"></strong>
+              <p id="quiz-feedback-explanation"></p>
+              <button type="button" class="btn btn-primary" id="quiz-next-btn">Next Question</button>
+            </div>
+          </div>
+
+          <div class="quiz-results" id="quiz-results" hidden>
+            <div class="results-badge" id="quiz-badge">Cyber Guardian</div>
+            <h3>Your Final Score: <span id="quiz-final-score">0</span> / <span id="quiz-final-total">12</span></h3>
+            <p id="quiz-performance-msg" class="final-message"></p>
+            <button type="button" class="btn btn-primary" id="quiz-restart-btn">Retake Quiz</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What To Do If You Get Scammed -->
+    <section id="scammed" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Emergency Action Plan</span>
+          <h2 class="section-title">What To Do If You Get Scammed</h2>
+          <p class="section-subtitle">
+            Stay calm and act fast. Quick action within the first hour can stop further damage and help recover lost funds.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card glass-card">
+            <span class="step-num">01</span>
+            <h3>Stop All Communication</h3>
+            <p>Do not reply to the scammer, do not argue, and block their phone number, email, or social media profile immediately.</p>
+          </div>
+          <div class="step-card glass-card">
+            <span class="step-num">02</span>
+            <h3>Never Send More Money</h3>
+            <p>Scammers often demand "processing fees" or "taxes" to release trapped money. Never pay anything further or share more details.</p>
+          </div>
+          <div class="step-card glass-card">
+            <span class="step-num">03</span>
+            <h3>Change Compromised Passwords</h3>
+            <p>Immediately update passwords on affected accounts and any other site where you used the same password. Log out of all active sessions.</p>
+          </div>
+          <div class="step-card glass-card">
+            <span class="step-num">04</span>
+            <h3>Enable Two-Factor Auth (2FA)</h3>
+            <p>Turn on 2FA using an authenticator app on your email, banking, and social accounts to lock out unauthorized access.</p>
+          </div>
+          <div class="step-card glass-card">
+            <span class="step-num">05</span>
+            <h3>Contact Your Bank Immediately</h3>
+            <p>If card details, UPI, or bank credentials were exposed, call your bank's official fraud helpline to freeze your card or account.</p>
+          </div>
+          <div class="step-card glass-card">
+            <span class="step-num">06</span>
+            <h3>Report to Official Channels</h3>
+            <p>Save screenshots of chats, URLs, and transaction IDs, then report the incident to your local cybercrime authority right away.</p>
+          </div>
+        </div>
+
+        <!-- India Official Helpline Callout -->
+        <div class="helpline-banner glass-card">
+          <div class="helpline-content">
+            <span class="helpline-tag">Official Reporting Channels (India)</span>
+            <h3>Victim of Financial Cyber Fraud or Online Crime?</h3>
+            <p>
+              Report immediately to the <strong>National Cyber Crime Reporting Portal</strong> or call the toll-free cybercrime helpline. Reporting financial fraud quickly improves the chance of freezing the scammer's account.
+            </p>
+          </div>
+          <div class="helpline-actions">
+            <div class="helpline-number">
+              <span>Helpline</span>
+              <strong>1930</strong>
+            </div>
+            <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Visit cybercrime.gov.in
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CyberSmart Slogans -->
+    <section id="slogans" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Remember &amp; Share</span>
+          <h2 class="section-title">CyberSmart Slogans</h2>
+          <p class="section-subtitle">
+            Five golden rules to keep in mind every time you go online. Click any card to copy and share it!
+          </p>
+        </div>
+
+        <div class="slogans-grid">
+          <button type="button" class="slogan-card glass-card" data-slogan="Nobody gives you a free phone just for sharing your password.">
+            <span class="slogan-num">01</span>
+            <p class="slogan-quote">“Nobody gives you a free phone just for sharing your password.”</p>
+            <span class="copy-hint">Click to copy</span>
+          </button>
+
+          <button type="button" class="slogan-card glass-card" data-slogan="Passwords are meant to be kept safe, not donated.">
+            <span class="slogan-num">02</span>
+            <p class="slogan-quote">“Passwords are meant to be kept safe, not donated.”</p>
+            <span class="copy-hint">Click to copy</span>
+          </button>
+
+          <button type="button" class="slogan-card glass-card" data-slogan="If it sounds too good to be true, it's probably a scam.">
+            <span class="slogan-num">03</span>
+            <p class="slogan-quote">“If it sounds too good to be true, it's probably a scam.”</p>
+            <span class="copy-hint">Click to copy</span>
+          </button>
+
+          <button type="button" class="slogan-card glass-card" data-slogan="Stop. Think. Verify. Then click.">
+            <span class="slogan-num">04</span>
+            <p class="slogan-quote">“Stop. Think. Verify. Then click.”</p>
+            <span class="copy-hint">Click to copy</span>
+          </button>
+
+          <button type="button" class="slogan-card glass-card" data-slogan="Your privacy is your responsibility.">
+            <span class="slogan-num">05</span>
+            <p class="slogan-quote">“Your privacy is your responsibility.”</p>
+            <span class="copy-hint">Click to copy</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 3L5 7.5V15.5C5 22.3 9.7 28.4 16 30C22.3 28.4 27 22.3 27 15.5V7.5L16 3Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M12 16L14.8 18.8L20.5 13" stroke="#facc15" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>CyberSmart</strong>
+            <small>Think Before You Click!</small>
+          </span>
+        </a>
+        <p class="footer-reminder">
+          Online safety reminder: CyberSmart never asks for your passwords, OTPs, or personal data. Stay alert, verify every link, and protect your digital footprint.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#password-safety">Password Safety</a></li>
+          <li><a href="#spot-scam">Spot the Scam</a></li>
+          <li><a href="#simulator">Scam Simulator</a></li>
+          <li><a href="#quiz">Cyber Safety Quiz</a></li>
+          <li><a href="#scammed">What To Do If Scammed</a></li>
+          <li><a href="#slogans">CyberSmart Slogans</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-help">
+        <h4>Need Help?</h4>
+        <p>India Cybercrime Helpline: <strong>1930</strong></p>
+        <p>Portal: <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="copyright-year">2026</span> CyberSmart. Educational Cyber-Safety Platform. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
